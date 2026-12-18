@@ -7,17 +7,17 @@
   "forward": 0.017095,
   "definition": "C12 与 C10 的可交易费后账户（执行成本 10bps）在同一记录区间内的相对累计收益：(1+R_C12)/(1+R_C10)−1"
  },
- "run_id": "20261218T025852Z",
- "run_manifest_sha256": "df7d47dbda382479569d225950c52df98e4a02cacbaf72f66fc3666d023a2b22",
+ "run_id": "20261218T075819Z",
+ "run_manifest_sha256": "8fc599f9cb6b80d8da18f0f2e975e7da443fd11205c256cd3b706c073ae1642b",
  "status": {
-  "last_check_beijing": "2026-12-18T08:56:21.022844+08:00",
+  "last_check_beijing": "2026-12-18T14:28:46.571296+08:00",
   "data_through": "20261217",
-  "data_updated_beijing": "2026-12-18T08:56:21.022844+08:00",
+  "data_updated_beijing": "2026-12-18T14:28:46.571296+08:00",
   "source_incomplete_calls": {
    "reference": 8,
    "sw_industry": 2
   },
-  "run_id": "20261218T025852Z"
+  "run_id": "20261218T075819Z"
  },
  "start_date": "20260101",
  "data_through": "20261217",
